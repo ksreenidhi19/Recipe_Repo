@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF6B6B</color>
+    <color name="primary_dark">#EE5B5B</color>
+    <color name="background_gradient_start">#FFF6E6</color>
+    <color name="background_gradient_end">#FFFFFF</color>
+    <color name="google_btn">#4285F4</color>
+    <color name="input_background">#F8F9FA</color>
+
+    <!-- Primary Colors -->
+    <color name="colorPrimary">#FF6B6B</color>
+    <color name="colorPrimaryDark">#EE5A5A</color>
+    <color name="colorAccent">#FF9E9E</color>
+
+    <!-- Background -->
+    <color name="background">#FFF5F5</color>
+    <color name="primaryColor">#2196F3</color>
+    <color name="primaryText">#212121</color>
+    <color name="secondaryText">#757575</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#333333</color>
+    <color name="textSecondary">#757575</color>
+
+    <!-- Error/Success -->
+    <color name="error_red">#FF5252</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="error">#FF5252</color>
+
+    <!-- Card Colors -->
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="cardElevation">#E0E0E0</color>
+    <color name="primaryFoodColor">#FF6B6B</color>
+    <color name="primaryDarkFoodColor">#EE5B5B</color>
+    <color name="accentFoodColor">#FFD93D</color>
+    <color name="food_bg">#FFF5E6</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="cardStrokeColor">#22000000</color>
+    <color name="primaryTextColor">#333333</color>
+    <color name="secondaryTextColor">#666666</color>
+    <color name="dividerColor">#11000000</color>
+    <color name="card_stroke_light">#1AFFFFFF</color>
+    <color name="error_20">#33B00020</color>
+    <color name="surface_container_highest">#FFF1F1F1</color>
+
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#EADDFF</color>
+    <color name="on_primary_container">#21005D</color>
+
+    <color name="secondary">#625B71</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="surface">#FFFBFE</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="on_surface_variant">#49454F</color>
+
+
+    <color name="on_background">#1C1B1F</color>
+    <color name="red_500">#F44336</color>
+    <color name="green_500">#4CAF50</color>
+
+    <!-- Custom Colors -->
+    <color name="surface_container">#F3EDF7</color>
+    <color name="primary_20">#336750A4</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+
+    <color name="on_error">#FFFFFF</color>
+</resources>

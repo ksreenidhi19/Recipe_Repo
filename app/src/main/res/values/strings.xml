@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Delish Dish</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="default_web_client_id">project-440382568317</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="register_now">Register Now</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="main_action">Main Action</string>
+    <string name="search_recipes">Search Recipes</string>
+    <string name="search">Search</string>
+    <string name="logout">Logout</string>
+    <string name="delishdish_recipes">DelishDish Recipes</string>
+    <string name="my_favorites">My Favorites</string>
+    <string name="world_cuisines">World Cuisines</string>
+    <string name="recipe_details">Recipe Details</string>
+    <string name="trending_now">Trending Recipes</string>
+    <string name="all_recipes">All Recipes\n</string>
+    <string name="toggle_favorite">Toggled</string>
+    <string name="transition_recipe_image">recipe_image_transition</string>
+    <string name="recipe_image_desc">Image of %1$s</string>
+    <string name="minutes_format">%d mins</string>
+    <string name="servings_format">%d servings</string>
+    <string name="view_source">View Source</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="share">Share</string>
+    <string name="apiKey">2819bf2320ac4d278226a981b8b6e8a5</string>
+    <string name="api_key">2819bf2320ac4d278226a981b8b6e8a5</string>
+
+    <string-array name="sort_criteria_options">
+        <item>Health</item>
+        <item>Calories</item>
+        <item>Popularity</item>
+        <item>Sugar</item>
+        <item>Carbohydrates</item>
+        <item>Total Fat</item>
+        <item>Trans Fat</item>
+        <item>Protein</item>
+        <item>Sodium</item>
+    </string-array>
+
+    <string-array name="sort_order_options">
+        <item>Ascending</item>
+        <item>Descending</item>
+    </string-array>
+</resources>

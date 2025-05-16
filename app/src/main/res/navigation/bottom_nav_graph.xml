@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bottom_nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.recipeapp.ui.home.HomeFragment"
+        android:label="Recipes"
+        tools:layout="@layout/fragment_home">
+        <argument
+            android:name="recipeId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoritesFragment"
+        android:name="com.example.recipeapp.ui.favorite.FavoriteFragment"
+        android:label="Favorites"
+        tools:layout="@layout/fragment_favorite" />
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.recipeapp.ui.search.SearchFragment"
+        android:label="Search"
+        tools:layout="@layout/fragment_search" />
+
+    <fragment
+        android:id="@+id/cuisineFragment"
+        android:name="com.example.recipeapp.ui.cuisine.CuisineFragment"
+        android:label="Select Cuisines"
+        tools:layout="@layout/fragment_cuisine">
+
+        <action
+            android:id="@+id/action_cuisineFragment_to_selectedCuisineFragment"
+            app:destination="@id/selectedCuisineFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/selectedCuisineFragment"
+        android:name="com.example.recipeapp.ui.cuisine.SelectedCuisineFragment"
+        android:label="Selected Cuisines"
+        tools:layout="@layout/fragment_selected_cuisine">
+
+        <argument
+            android:name="selectedCuisines"
+            app:argType="string" />
+    </fragment>
+
+</navigation>
